@@ -49,7 +49,7 @@ jobs:
           test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
       - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e
         with:
-          node-version: "22.17.1"
+          node-version: "22.24.0"
       - name: Build the isolated sample monitoring artifact
         working-directory: ops/monitoring
         env:
